@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brew Restaurant</title>
+  <style>
+    /* ---------------- Base Styles ---------------- */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f4f0e8; /* Earthy light background */
+      color: #3e3a36; /* Natural dark text */
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    h1, h2, h3 {
+      font-weight: 600;
+    }
+
+    /* ---------------- Navbar ---------------- */
+    nav {
+      background-color: #d8c9b5; /* Natural earthy tone */
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav .logo {
+      font-size: 2rem;
+      font-weight: bold;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 1.5rem;
+    }
+
+    nav ul li:hover {
+      text-decoration: underline;
+      cursor: pointer;
+    }
+
+    /* ---------------- Hero Section ---------------- */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 4rem 2rem;
+      background-image: url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38'); /* placeholder */
+      background-size: cover;
+      background-position: center;
+      color: #fff;
+    }
+
+    .hero h1 {
+      font-size: 4rem;
+      margin-bottom: 1rem;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.4);
+    }
+
+    .hero p {
+      font-size: 1.5rem;
+      max-width: 600px;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+    }
+
+    /* ---------------- Sections ---------------- */
+    section {
+      padding: 4rem 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      text-align: center;
+      color: #5a4b3c;
+    }
+
+    /* ---------------- Order & Reservation Forms ---------------- */
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    input, textarea, select, button {
+      padding: 0.8rem;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+
+    button {
+      background-color: #8a6e4f; /* earthy button */
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #7a5e3f;
+    }
+
+    /* ---------------- Gallery ---------------- */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+
+    .gallery img {
+      border-radius: 8px;
+      height: 250px;
+      object-fit: cover;
+      transition: transform 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    /* ---------------- Feedback ---------------- */
+    .feedback-item {
+      background-color: #e5d8c4;
+      padding: 1rem;
+      border-radius: 5px;
+      margin-bottom: 1rem;
+    }
+
+    /* ---------------- Footer ---------------- */
+    footer {
+      background-color: #d8c9b5;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    /* ---------------- Responsive ---------------- */
+    @media(max-width: 768px){
+      .hero h1 {
+        font-size: 3rem;
+      }
+
+      .hero p {
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Brew</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#order">Order</a></li>
+      <li><a href="#reservation">Reservation</a></li>
+      <li><a href="#feedback">Feedback</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <h1>Brew</h1>
+    <p>Experience the warmth and taste of natural, earthy flavors at Brew Restaurant.</p>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery">
+    <h2>Our Restaurant</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" alt="Restaurant 1">
+      <img src="https://images.unsplash.com/photo-1555992336-c48a1d9e5a13" alt="Restaurant 2">
+      <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38" alt="Restaurant 3">
+    </div>
+  </section>
+
+  <!-- Order Section -->
+  <section id="order">
+    <h2>Order Food</h2>
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Order Details (Dish names, quantity, etc.)" rows="4" required></textarea>
+      <button type="submit">Place Order</button>
+    </form>
+  </section>
+
+  <!-- Reservation Section -->
+  <section id="reservation">
+    <h2>Reservation</h2>
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="date" required>
+      <input type="time" required>
+      <input type="number" placeholder="Number of Guests" min="1" required>
+      <button type="submit">Book Table</button>
+    </form>
+  </section>
+
+  <!-- Feedback Section -->
+  <section id="feedback">
+    <h2>Customer Feedback</h2>
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <textarea placeholder="Your Feedback" rows="4" required></textarea>
+      <button type="submit">Submit Feedback</button>
+    </form>
+    <div class="feedback-item">
+      <p>"Loved the ambiance and the coffee! – A. Sharma"</p>
+    </div>
+    <div class="feedback-item">
+      <p>"Great place for a quiet evening. – R. Gupta"</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p style="text-align:center;">123 Brew Street, City, Country | Phone: +91 12345 67890 | Email: contact@brew.com</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Brew Restaurant. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
